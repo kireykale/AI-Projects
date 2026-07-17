@@ -98,13 +98,14 @@ Clone the repository:
 
 git clone https://github.com/kireykale/AI-Projects.git
 
-Move into the project directory:
-
-cd your-repository
+Move into the project directory
 
 Install dependencies:
-
-pip install -r requirements.txt
+pip install uv
+uv init
+uv sync
+##activate virtual environment
+uv add ultralytics opencv-python streamlit
 
 ---
 
@@ -112,7 +113,7 @@ pip install -r requirements.txt
 
 Launch the Streamlit app:
 
-streamlit run app.py
+streamlit run final_app.py
 
 ## 🧠 Model Training
 
@@ -120,7 +121,7 @@ Train the YOLO26 model:
 
 the model already exists with best weights in the path
 
-first version yolo26n\detect\custom_yolo26\weights\best.pt
+path = "first version yolo26n\detect\custom_yolo26\weights\best.pt"
 
 ---
 
